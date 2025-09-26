@@ -1,7 +1,7 @@
 # нєℓℓσ ωσяℓ∂! 𝓘'𝓶 𝓢𝓸𝓾𝓶𝔂𝓪𝓷𝓮𝓮𝓵.
 
 
-## SDE @NIC | Machine Learning | WebDev | NLP | Tech Enthusiast
+## EX-SDE @NIC | Machine Learning | WebDev | NLP | Tech Enthusiast
 
 ### I love to code and a passionate macro photographer 📸.
 
